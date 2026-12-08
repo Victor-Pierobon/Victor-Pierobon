@@ -17,10 +17,9 @@
 
 ### 👋 Sobre mim
 
-- 🎓 Estudante de tecnologia em Brasília (DF)
-- 🤖 Gosto de usar **IA e dados** para resolver problemas reais: auditoria, legislação, transporte público
-- 🎮 Nas horas vagas, desenvolvo **jogos** e apps que transformam rotina em RPG
-- 🏆 Participo de **hackathons** sempre que posso
+-Desenvolvedor
+-Focado em Backend mas faço um pouco de tudo, automações, sistemas de monitoramento, IA e muito mais
+
 
 ### 🛠️ Tecnologias
 
