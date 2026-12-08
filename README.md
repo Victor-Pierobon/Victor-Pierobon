@@ -17,8 +17,7 @@
 
 ### 👋 Sobre mim
 
--Desenvolvedor
--Focado em Backend mas faço um pouco de tudo, automações, sistemas de monitoramento, IA e muito mais
+Desenvolvedor Focado em Backend mas faço um pouco de tudo, automações, sistemas de monitoramento, IA e muito mais
 
 
 ### 🛠️ Tecnologias
