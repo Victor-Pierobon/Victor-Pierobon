@@ -1,0 +1,31 @@
+{
+  "username": "Victor-Pierobon",
+  "name": "VICTOR",
+  "role": "Desenvolvedor",
+  "tagline": "automações, monitoramento, IA e muito mais",
+  "location": "",
+  "about": [
+    { "message": "criando o ArcaneSyntax: cada feitiço é código Python real", "date": "dez 2026" },
+    { "message": "monitorando proposições do Congresso com o Argos", "date": "ago 2026" },
+    { "message": "prototipando acessibilidade no transporte do DF: Hermes", "date": "jun 2026" },
+    { "message": "gamificando a vida real com o Kings Path", "date": "mai 2026" },
+    { "message": "AuditIA: grafos + IA generativa contra fraudes", "date": "out 2025" },
+    { "message": "init: primeiro commit no GitHub", "date": "2024" }
+  ],
+  "stack": [
+    ["Python", "siPython"], ["TypeScript", "siTypescript"], ["JavaScript", "siJavascript"], ["HTML", "siHtml5"],
+    ["CSS", "siCss"], ["React", "siReact"], ["Dart", "siDart"], ["Flutter", "siFlutter"],
+    ["Godot", "siGodotengine"], ["Raspberry Pi", "siRaspberrypi"], ["Git", "siGit"], ["Linux", "siLinux"]
+  ],
+  "projects": [
+    { "name": "AEGIS", "description": "Assistente pessoal de IA para desktop, por voz e texto, com skills que executam tarefas reais.", "language": "Python", "tags": ["Gemini Live", "PyQt6", "Privado"] },
+    { "name": "HermesIFB", "url": "https://github.com/Victor-Pierobon/HermesIFB", "description": "Embarque assistido no transporte público: totem na parada avisa o motorista via rádio LoRa.", "language": "Python", "tags": ["LoRa", "RFID", "Acessibilidade"] },
+    { "name": "ArcaneSyntax", "url": "https://github.com/Victor-Pierobon/ArcaneSyntax", "description": "Metroidvania em pixel art onde cada feitiço é código Python real.", "language": "GDScript", "tags": ["Godot", "Python", "Jogo"] },
+    { "name": "Horus", "description": "Inteligência legislativa: busca textual, grafos, dashboards e resumos com IA.", "language": "TypeScript", "tags": ["IA", "Grafos", "Privado"] }
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/Victor-Pierobon", "icon": "siGithub" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/victor-martineli-92203718b/", "icon": "linkedin" },
+    { "label": "Instagram", "url": "https://instagram.com/victor.martineli.p", "icon": "siInstagram" }
+  ]
+}
